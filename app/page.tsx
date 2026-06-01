@@ -19,7 +19,7 @@ export default function HomePage() {
             规划你的日本之旅
           </h1>
           <p className="mt-4 max-w-xl text-lg text-red-50">
-            精选东京、关西、北海道行程模板，目的地实用信息，一键生成适合你的旅行计划。
+            精选东京、关西、北海道行程模板，目的地实用信息，一键生成适合你的旅行计划。。
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
